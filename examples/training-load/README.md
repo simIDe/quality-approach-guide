@@ -25,7 +25,16 @@ You need Python 3.11 or later and [uv](https://docs.astral.sh/uv/). From the rep
 uv run python examples/training-load/run.py
 ```
 
-This command sets up the environment if needed, generates `data/sessions.csv`, loads it into SQLite, runs the checks, computes the weekly table and writes `output/report.md`. The database `output/training_load.sqlite` stays available to explore the tables. The `data/` and `output/` folders are recreated on every run and are not versioned.
+This command sets up the environment if needed, generates `data/sessions.csv`, loads it into SQLite, runs the checks, computes the weekly table, prints the report and writes it to `output/report.md`. The database `output/training_load.sqlite` stays available to explore the tables. The `data/` and `output/` folders are recreated on every run and are not versioned.
+
+The command follows the usual conventions of a command-line tool:
+
+| Convention | Here |
+| --- | --- |
+| The result goes to standard output | the report, so `run.py > my-report.md` works |
+| Messages go to standard error | the last line: checks passed, path of the report |
+| The exit code says how it went | 0 by default; with `--strict`, 1 if a check finds an anomaly |
+| Options are documented | `--help` lists them; `--quiet` writes the file without printing it |
 
 ## Run the tests
 

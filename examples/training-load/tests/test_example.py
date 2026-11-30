@@ -6,7 +6,7 @@ import pytest
 from checks import run_checks
 from generate import END_DATE, clean_sessions, generate_sessions, write_csv
 from pipeline import load, transform
-from run import run
+from run import main, run
 
 
 @pytest.fixture
@@ -60,3 +60,16 @@ def test_the_report_says_how_each_defect_is_handled(tmp_path):
     text = run(tmp_path).read_text(encoding="utf-8")
     assert all(word in text for word in ["corrected", "excluded", "flagged"])
     assert "| A01 | 2026-09-28 |" in text
+
+
+def test_the_command_prints_the_report_and_keeps_messages_apart(tmp_path, capsys):
+    assert main([], folder=tmp_path) == 0  # anomalies are handled: not a failure by default
+    out, err = capsys.readouterr()
+    assert out == (tmp_path / "output" / "report.md").read_text(encoding="utf-8")
+    assert "Report written" in err and "Report written" not in out
+
+
+def test_quiet_prints_nothing_and_strict_fails_on_anomalies(tmp_path, capsys):
+    assert main(["--quiet"], folder=tmp_path) == 0
+    assert capsys.readouterr().out == ""
+    assert main(["--quiet", "--strict"], folder=tmp_path) == 1

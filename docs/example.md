@@ -4,7 +4,7 @@ title: The example
 
 # The example: weekly training load
 
-The [`examples/training-load/`](https://github.com/simIDe/quality-approach-guide/tree/main/examples/training-load) folder contains a minimal *data product* (data prepared for a specific user and decision) that runs end to end with a single command. It can be read in twenty minutes: under 300 lines of Python, tests included.
+The [`examples/training-load/`](https://github.com/simIDe/quality-approach-guide/tree/main/examples/training-load) folder contains a minimal *data product* (data prepared for a specific user and decision) that runs end to end with a single command. It can be read in twenty minutes: about 340 lines of Python, tests included.
 
 It shows one way of doing things, not the only one. Your project can use other tools and a different organisation.
 
@@ -41,7 +41,7 @@ uv run python examples/training-load/run.py
 uv run pytest -q
 ```
 
-The report is written to `examples/training-load/output/report.md`. The [example's README](https://github.com/simIDe/quality-approach-guide/blob/main/examples/training-load/README.md) also gives the equivalent with pip and venv.
+The report is printed in the terminal and written to `examples/training-load/output/report.md`. Add `--help` to the first command to see its options. The [example's README](https://github.com/simIDe/quality-approach-guide/blob/main/examples/training-load/README.md) also gives the equivalent with pip and venv.
 
 On every pull request (a proposed change reviewed before being merged), the [`example.yml`](https://github.com/simIDe/quality-approach-guide/blob/main/.github/workflows/example.yml) workflow reruns the command and the tests on Linux, Windows and macOS.
 
