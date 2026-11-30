@@ -4,7 +4,7 @@ title: L'exemple
 
 # L'exemple : charge d'entraînement hebdomadaire
 
-Le dossier [`examples/training-load/`](https://github.com/simIDe/quality-approach-guide/tree/main/examples/training-load) contient un *data product* (produit de données : des données préparées pour un utilisateur et une décision précis) minimal, qui tourne de bout en bout avec une seule commande. Il se lit en vingt minutes : moins de 300 lignes de Python, tests compris.
+Le dossier [`examples/training-load/`](https://github.com/simIDe/quality-approach-guide/tree/main/examples/training-load) contient un *data product* (produit de données : des données préparées pour un utilisateur et une décision précis) minimal, qui tourne de bout en bout avec une seule commande. Il se lit en vingt minutes : environ 340 lignes de Python, tests compris.
 
 Il montre une façon de faire, pas la seule. Votre projet peut utiliser d'autres outils et une autre organisation.
 
@@ -41,7 +41,7 @@ uv run python examples/training-load/run.py
 uv run pytest -q
 ```
 
-Le rapport est écrit dans `examples/training-load/output/report.md`. Le [README de l'exemple](https://github.com/simIDe/quality-approach-guide/blob/main/examples/training-load/README.md) donne aussi l'équivalent avec pip et venv.
+Le rapport est affiché dans le terminal et écrit dans `examples/training-load/output/report.md`. Ajoutez `--help` à la première commande pour voir ses options. Le [README de l'exemple](https://github.com/simIDe/quality-approach-guide/blob/main/examples/training-load/README.md) donne aussi l'équivalent avec pip et venv.
 
 À chaque pull request (proposition de modification relue avant d'être fusionnée), le workflow [`example.yml`](https://github.com/simIDe/quality-approach-guide/blob/main/.github/workflows/example.yml) relance la commande et les tests sur Linux, Windows et macOS.
 

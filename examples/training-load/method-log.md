@@ -14,6 +14,8 @@ An excerpt, to show the format. A group's log is longer and written as the work 
 | 2026-11-25 | A duration under 10 "minutes" is assumed to have been entered in hours | A session shorter than ten minutes is implausible for this club; the rule stays an assumption and is written in the product sheet as a limit | coding agent |
 | 2026-11-25 | CI on Linux, Windows and macOS | Check that the single command works on the students' three systems | coding agent |
 | 2026-11-25 | Example translated to English (code, tables, report, documents), French kept as a site translation | The repository is now in English; same seed, same defects, same checks, and the generated data is byte-identical | coding agent |
+| 2026-11-30 | The report is also printed in the terminal; messages go to standard error; `--quiet` and `--strict` options | The user sees the result without opening a file, the output can be redirected, and a script can tell from the exit code whether a check found an anomaly | teacher, coding agent |
+| 2026-11-30 | The example is now about 340 lines of Python, above the 300 lines first aimed for | Two tests and the command-line options were worth the extra lines; the limit was a means to keep the example readable, not a goal | teacher |
 
 ## Use of AI
 

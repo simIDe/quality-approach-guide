@@ -31,7 +31,7 @@ uv run python examples/training-load/run.py   # data, pipeline, checks, report
 uv run pytest -q                              # tests
 ```
 
-The report is written to `examples/training-load/output/report.md`. See the [example's README](examples/training-load/README.md).
+The report is printed in the terminal and written to `examples/training-load/output/report.md`. See the [example's README](examples/training-load/README.md).
 
 ## Licence
 
