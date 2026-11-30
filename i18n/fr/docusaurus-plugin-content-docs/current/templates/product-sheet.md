@@ -33,6 +33,12 @@ Une page qui dit pour qui est le produit, à quelle décision il sert et ce qu'i
 
 **Données personnelles :** oui ou non. Si oui, lesquelles et comment elles sont protégées.
 
+**Risque qualité principal :** ce qui pourrait être faux dans les données, et le contrôle qui le détecterait.
+
+**Trois premières tâches :** assez petites pour être vérifiées, avec un nom en face de chacune.
+
+Ces deux dernières rubriques aident à démarrer : c'est une aide de travail, pas un élément évalué ligne par ligne.
+
 ## Un exemple rempli
 
 **Nom du produit :** Charge d'entraînement hebdomadaire, club de course à pied.
@@ -58,3 +64,7 @@ Une page qui dit pour qui est le produit, à quelle décision il sert et ce qu'i
 | Séances synthétiques (identifiant d'athlète fictif, date, durée, effort perçu) | Générées par un script de l'exemple, avec une graine aléatoire fixe | Celle du dépôt | Régénérées à chaque lancement |
 
 **Données personnelles :** non. Les athlètes sont fictifs et les données sont générées par un script. Avec de vraies séances, l'effort perçu et la durée d'entraînement d'une personne identifiable seraient des données personnelles, et la fiche le signalerait.
+
+**Risque qualité principal :** des durées saisies en heures au lieu de minutes, qui réduiraient la charge d'une semaine. Contrôle : toute durée inférieure à 10 est listée dans le rapport.
+
+**Trois premières tâches :** générer le fichier de séances synthétiques (nom 1) ; écrire un contrôle par dimension de qualité (nom 2) ; calculer la table hebdomadaire et le rapport (nom 3).
